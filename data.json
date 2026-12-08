@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:18:41Z",
+  "updated": "2026-12-08T09:05:09Z",
   "count": 179,
   "data": [
     {
@@ -147,10 +147,10 @@
       "listDate": "115/12/17",
       "shares": 1224000,
       "price": "59.8",
-      "realPrice": "未訂出",
+      "realPrice": "59.8",
       "broker": "兆豐",
       "subShares": 1000,
-      "totalAmt": 0,
+      "totalAmt": 73195200,
       "qualified": 0,
       "winRate": 0.0
     },
@@ -165,11 +165,11 @@
       "drawDate": "115/12/07",
       "listDate": "115/12/10",
       "shares": 100000,
-      "price": "100",
-      "realPrice": "100",
+      "price": "101.141",
+      "realPrice": "101.141",
       "broker": "中華郵政公司",
       "subShares": 1000,
-      "totalAmt": 10000000,
+      "totalAmt": 10114100,
       "qualified": 0,
       "winRate": 0.0
     },
