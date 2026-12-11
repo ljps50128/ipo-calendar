@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:08:49Z",
+  "updated": "2026-12-11T12:53:28Z",
   "count": 182,
   "data": [
     {
@@ -71,10 +71,10 @@
       "listDate": "115/12/22",
       "shares": 727000,
       "price": "115",
-      "realPrice": "未訂出",
+      "realPrice": "96.13",
       "broker": "凱基",
       "subShares": 1000,
-      "totalAmt": 0,
+      "totalAmt": 69886510,
       "qualified": 0,
       "winRate": 0.0
     },
@@ -208,8 +208,8 @@
       "broker": "兆豐",
       "subShares": 1000,
       "totalAmt": 73195200,
-      "qualified": 0,
-      "winRate": 0.0
+      "qualified": 46836,
+      "winRate": 2.61
     },
     {
       "id": 12,
