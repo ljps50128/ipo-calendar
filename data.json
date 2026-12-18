@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:57:21Z",
+  "updated": "2026-12-18T03:17:26Z",
   "count": 186,
   "data": [
     {
@@ -71,10 +71,10 @@
       "listDate": "115/12/29",
       "shares": 1314000,
       "price": "36.4",
-      "realPrice": "未訂出",
+      "realPrice": "36.38",
       "broker": "宏遠",
       "subShares": 1000,
-      "totalAmt": 0,
+      "totalAmt": 47803320,
       "qualified": 0,
       "winRate": 0.0
     },
@@ -90,10 +90,10 @@
       "listDate": "115/12/29",
       "shares": 615000,
       "price": "25.5",
-      "realPrice": "未訂出",
+      "realPrice": "21.29",
       "broker": "凱基",
       "subShares": 1000,
-      "totalAmt": 0,
+      "totalAmt": 13093350,
       "qualified": 0,
       "winRate": 0.0
     },
@@ -109,10 +109,10 @@
       "listDate": "115/12/29",
       "shares": 554000,
       "price": "50",
-      "realPrice": "未訂出",
+      "realPrice": "45.15",
       "broker": "元大",
       "subShares": 1000,
-      "totalAmt": 0,
+      "totalAmt": 25013100,
       "qualified": 0,
       "winRate": 0.0
     },
