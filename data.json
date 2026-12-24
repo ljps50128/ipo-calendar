@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:05:36Z",
+  "updated": "2026-12-24T04:12:26Z",
   "count": 188,
   "data": [
     {
@@ -52,10 +52,10 @@
       "listDate": "116/01/05",
       "shares": 1332000,
       "price": "192",
-      "realPrice": "未訂出",
+      "realPrice": "188.55",
       "broker": "元大",
       "subShares": 1000,
-      "totalAmt": 0,
+      "totalAmt": 251148600,
       "qualified": 0,
       "winRate": 0.0
     },
@@ -75,8 +75,8 @@
       "broker": "中國信託",
       "subShares": 1000,
       "totalAmt": 40680000,
-      "qualified": 0,
-      "winRate": 0.0
+      "qualified": 58735,
+      "winRate": 1.22
     },
     {
       "id": 5,
@@ -94,8 +94,8 @@
       "broker": "凱基",
       "subShares": 1000,
       "totalAmt": 530400000,
-      "qualified": 0,
-      "winRate": 0.0
+      "qualified": 140486,
+      "winRate": 7.26
     },
     {
       "id": 6,
