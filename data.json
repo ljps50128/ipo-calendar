@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:57:27Z",
+  "updated": "2026-12-30T04:14:21Z",
   "count": 188,
   "data": [
     {
@@ -37,8 +37,8 @@
       "broker": "元大",
       "subShares": 2000,
       "totalAmt": 395312000,
-      "qualified": 0,
-      "winRate": 0.0
+      "qualified": 67928,
+      "winRate": 18.77
     },
     {
       "id": 3,
@@ -56,8 +56,8 @@
       "broker": "元大",
       "subShares": 1000,
       "totalAmt": 251148600,
-      "qualified": 0,
-      "winRate": 0.0
+      "qualified": 68486,
+      "winRate": 1.94
     },
     {
       "id": 4,
