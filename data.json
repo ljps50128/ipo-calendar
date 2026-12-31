@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:14:21Z",
+  "updated": "2026-12-31T04:25:17Z",
   "count": 188,
   "data": [
     {
@@ -18,8 +18,8 @@
       "broker": "台新",
       "subShares": 1000,
       "totalAmt": 34080000,
-      "qualified": 0,
-      "winRate": 0.0
+      "qualified": 5793,
+      "winRate": 3.67
     },
     {
       "id": 2,
